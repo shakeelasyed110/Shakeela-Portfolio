@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shakeela Syed - Final Year BS Software Engineering Student (Graduating Soon) | SQA Specialist, UI/UX Designer & Frontend Developer">
+  <title>Shakeela Syed | Final Year Software Engineer & UI/UX Designer</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background Orbs -->
+  <div class="bg-glow-orb orb-1"></div>
+  <div class="bg-glow-orb orb-2"></div>
+  <div class="bg-glow-orb orb-3"></div>
+
+  <!-- Header / Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-bracket">&lt;</span><span class="brand-name">Shakeela</span><span class="brand-dot">.</span><span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-glow nav-cta">Let's Connect</a>
+
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-container">
+        <div class="hero-content reveal">
+          <div class="hero-badge pulse-badge">
+            <span class="status-indicator"></span>
+            🎓 Final Year BSSE &bull; Graduating Soon &bull; Open for Roles
+          </div>
+          <h1 class="hero-title">
+            Assalam-o-Alaikum, I'm <br>
+            <span class="gradient-text glow-text">Shakeela Syed</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I am a <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            Final-year Software Engineering student reaching graduation. Dedicated to crafting bug-free software via detailed <strong>SQA & Manual Testing</strong>, designing delightful interfaces in <strong>Figma</strong>, and developing clean <strong>Frontend</strong> solutions.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary btn-shine">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/Shakeelasyed110" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/shakeela-syed" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="mailto:syedashakeela13@gmail.com" aria-label="Email Shakeela" class="social-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </a>
+            <a href="tel:03040533365" aria-label="Call Shakeela" class="social-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Code Visual Card -->
+        <div class="hero-visual reveal">
+          <div class="floating-wrapper">
+            <div class="code-editor-card glass-panel">
+              <div class="editor-header">
+                <div class="editor-dots">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <span class="editor-filename">shakeela_profile.json</span>
+                <span class="badge-mini">Final Year</span>
+              </div>
+              <div class="editor-body">
+                <pre><code>{
+  <span class="tok-prop">"candidate"</span>: <span class="tok-str">"Shakeela Syed"</span>,
+  <span class="tok-prop">"degree"</span>: <span class="tok-str">"BS Software Engineering"</span>,
+  <span class="tok-prop">"academicStatus"</span>: <span class="tok-hl">"Final Year (Graduating Soon)"</span>,
+  <span class="tok-prop">"keyFocus"</span>: [
+    <span class="tok-str">"Software Quality Assurance (SQA)"</span>,
+    <span class="tok-str">"UI/UX Designing (Figma)"</span>,
+    <span class="tok-str">"Frontend Web Development"</span>
+  ],
+  <span class="tok-prop">"officeSuite"</span>: [<span class="tok-str">"MS Excel"</span>, <span class="tok-str">"MS Word"</span>],
+  <span class="tok-prop">"readyFor"</span>: <span class="tok-str">"Internships & Full-Time Roles"</span>
+}</code></pre>
+              </div>
+            </div>
+
+            <!-- Floating Badge Accents -->
+            <div class="floating-pill pill-sqa">
+              <span>🧪 Manual QA & STLC</span>
+            </div>
+            <div class="floating-pill pill-uiux">
+              <span>🎨 Figma & UI/UX</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic & Career Path</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text glass-card reveal">
+            <h3 class="about-heading">
+              Final-Year BS Software Engineering Student stepping into the Tech Industry!
+            </h3>
+            <p>
+              I am currently completing the final phase of my <strong>BS Software Engineering degree</strong>. As my university journey concludes, I am eager to apply practical knowledge in <strong>Software Quality Assurance (Manual Testing)</strong>, <strong>UI/UX Design</strong>, and <strong>Frontend Engineering</strong> to impactful real-world software products.
+            </p>
+            <p>
+              Throughout my degree, I have acquired comprehensive experience designing <strong>Test Scenarios & Test Cases</strong>, conducting Functional/Regression testing, crafting interactive wireframes in <strong>Figma</strong>, and maintaining structured reports in <strong>MS Excel & MS Word</strong>.
+            </p>
+            <div class="about-cta">
+              <a href="#contact" class="btn btn-primary">Hire / Work With Me</a>
+              <a href="#skills" class="btn btn-outline">Explore My Toolkit</a>
+            </div>
+          </div>
+
+          <div class="about-stats-grid reveal">
+            <div class="stat-card glass-card">
+              <div class="stat-icon-wrapper">🎓</div>
+              <span class="stat-number">Final Year</span>
+              <span class="stat-label">Graduating BSSE Student</span>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-icon-wrapper">🧪</div>
+              <span class="stat-number">100+</span>
+              <span class="stat-label">Test Cases & Bug Reports</span>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-icon-wrapper">🎨</div>
+              <span class="stat-number">20+</span>
+              <span class="stat-label">Figma Screens & Prototypes</span>
+            </div>
+            <div class="stat-card glass-card">
+              <div class="stat-icon-wrapper">⚡</div>
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Dedication to Quality</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Core Strengths</span>
+          <h2 class="section-title">Skills & Technologies</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- SQA Card -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon-box gradient-sqa">🧪</div>
+              <div>
+                <h3 class="category-title">Quality Assurance (SQA)</h3>
+                <span class="category-badge">Testing & Verification</span>
+              </div>
+            </div>
+            <p class="category-desc">Thorough manual testing to ensure reliability, flawless user flow, and defect prevention.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Manual Testing</span>
+              <span class="skill-tag">Test Case Design</span>
+              <span class="skill-tag">Bug Reporting & Tracking</span>
+              <span class="skill-tag">STLC & SDLC</span>
+              <span class="skill-tag">Boundary Value Analysis</span>
+              <span class="skill-tag">Equivalence Partitioning</span>
+              <span class="skill-tag">Regression Testing</span>
+              <span class="skill-tag">Jira / Trello</span>
+            </div>
+          </div>
+
+          <!-- UI/UX Card -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon-box gradient-uiux">🎨</div>
+              <div>
+                <h3 class="category-title">UI/UX Design</h3>
+                <span class="category-badge">Human-Centered Design</span>
+              </div>
+            </div>
+            <p class="category-desc">Transforming ideas into user-friendly, high-fidelity layouts, prototypes, and design systems.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Wireframing</span>
+              <span class="skill-tag">Interactive Prototyping</span>
+              <span class="skill-tag">User Flow Diagrams</span>
+              <span class="skill-tag">Design Systems</span>
+              <span class="skill-tag">Usability Testing</span>
+              <span class="skill-tag">Mobile & Web UI</span>
+            </div>
+          </div>
+
+          <!-- Frontend Card -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon-box gradient-code">💻</div>
+              <div>
+                <h3 class="category-title">Frontend Development</h3>
+                <span class="category-badge">Web Interfaces</span>
+              </div>
+            </div>
+            <p class="category-desc">Building lightweight, responsive, and cross-browser compatible web experiences.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5 (Semantic)</span>
+              <span class="skill-tag">CSS3 & Flexbox / Grid</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">Responsive Layouts</span>
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">Browser DevTools</span>
+            </div>
+          </div>
+
+          <!-- Productivity & Documentation Card -->
+          <div class="skill-category glass-card reveal">
+            <div class="category-header">
+              <div class="category-icon-box gradient-office">📊</div>
+              <div>
+                <h3 class="category-title">Office & Documentation</h3>
+                <span class="category-badge">Reports & Analysis</span>
+              </div>
+            </div>
+            <p class="category-desc">Precision documentation, data organization, test reporting, and academic presentations.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">MS Excel (Formulas & VLOOKUP)</span>
+              <span class="skill-tag">Data Pivot & Charts</span>
+              <span class="skill-tag">MS Word (SRS & Docs)</span>
+              <span class="skill-tag">PowerPoint Presentations</span>
+              <span class="skill-tag">Technical Report Writing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Practical Portfolio</span>
+          <h2 class="section-title">Academic & Hands-on Projects</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-container reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="sqa">SQA & Testing</button>
+          <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+          <button class="filter-btn" data-filter="frontend">Frontend Web</button>
+          <button class="filter-btn" data-filter="office">Excel & Analytics</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1: SQA -->
+          <article class="project-card glass-card reveal" data-category="sqa">
+            <div class="project-header">
+              <span class="project-badge badge-sqa">SQA & Manual Testing</span>
+              <div class="project-links">
+                <a href="https://github.com/Shakeelasyed110" target="_blank" rel="noopener noreferrer" title="View GitHub" aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce Application Test Suite</h3>
+              <p class="project-desc">Complete STLC implementation including Test Plan, 90+ positive/negative test cases covering checkout flows, user authentication, and detailed defect logs.</p>
+              <div class="project-tags">
+                <span>Manual Testing</span>
+                <span>Test Cases</span>
+                <span>Bug Lifecycle</span>
+                <span>MS Excel</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: UI/UX -->
+          <article class="project-card glass-card reveal" data-category="uiux">
+            <div class="project-header">
+              <span class="project-badge badge-uiux">UI/UX Design</span>
+              <div class="project-links">
+                <a href="https://github.com/Shakeelasyed110" target="_blank" rel="noopener noreferrer" title="View Figma / GitHub" aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Healthcare & Doctor Appointment Mobile App UI</h3>
+              <p class="project-desc">User-centric mobile app design with end-to-end Figma interactive prototype, empathetic user persona mapping, and reusable component design system.</p>
+              <div class="project-tags">
+                <span>Figma</span>
+                <span>Mobile UI</span>
+                <span>Prototyping</span>
+                <span>Wireframes</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Frontend -->
+          <article class="project-card glass-card reveal" data-category="frontend">
+            <div class="project-header">
+              <span class="project-badge badge-code">Frontend Web</span>
+              <div class="project-links">
+                <a href="https://github.com/Shakeelasyed110" target="_blank" rel="noopener noreferrer" title="View Source" aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Student Academic Portal Dashboard</h3>
+              <p class="project-desc">A fully responsive dashboard application built with modern HTML5, CSS Grid, and vanilla JavaScript for real-time grade calculations and attendance monitoring.</p>
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>CSS3 Variables</span>
+                <span>JavaScript</span>
+                <span>Responsive</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Office & Analytics -->
+          <article class="project-card glass-card reveal" data-category="office">
+            <div class="project-header">
+              <span class="project-badge badge-office">Excel & Documentation</span>
+              <div class="project-links">
+                <a href="https://github.com/Shakeelasyed110" target="_blank" rel="noopener noreferrer" title="View Source" aria-label="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Automated Student Grade & Analytics Sheet</h3>
+              <p class="project-desc">Advanced Excel workbook integrating VLOOKUP, INDEX-MATCH, conditional data formatting, and automated GPA summaries accompanied by an SRS document in MS Word.</p>
+              <div class="project-tags">
+                <span>MS Excel</span>
+                <span>Formulas</span>
+                <span>Pivot Tables</span>
+                <span>MS Word</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section experience" id="experience">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Milestones</span>
+          <h2 class="section-title">Education & Experience</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge">🎓 Final Year &bull; University Ending Soon</div>
+              <h3 class="timeline-role">Bachelor of Science in Software Engineering (BSSE)</h3>
+              <div class="timeline-company">Undergraduate Degree Program</div>
+              <p class="timeline-desc">
+                Currently wrapping up the final academic year of my BS Software Engineering degree. Focused on Software Quality Assurance, Software Testing Methodologies, Human-Computer Interaction (HCI / UI-UX), and Database Systems.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <div class="timeline-badge">⚡ Capstone & Hands-on Work</div>
+              <h3 class="timeline-role">SQA, UI/UX Design & Frontend Development</h3>
+              <div class="timeline-company">Academic Projects & Independent Studies</div>
+              <p class="timeline-desc">
+                Conducted rigorous manual testing lifecycles, authored bug tracking matrices, created wireframe prototypes in Figma, and developed accessible frontend web layouts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="section-container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Start A Conversation</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal">
+            <h3 class="contact-heading">Looking for an enthusiastic, soon-to-graduate Software Engineer?</h3>
+            <p class="contact-subtext">
+              I am actively seeking <strong>internships, entry-level SQA / UI-UX / Frontend roles</strong>, and project collaborations as my university tenure concludes.
+            </p>
+
+            <div class="contact-details">
+              <a href="mailto:syedashakeela13@gmail.com" class="contact-item">
+                <div class="contact-icon-box">📧</div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">syedashakeela13@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="tel:03040533365" class="contact-item">
+                <div class="contact-icon-box">📞</div>
+                <div>
+                  <span class="contact-label">Phone & WhatsApp</span>
+                  <span class="contact-value">0304 0533365</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/shakeela-syed" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-icon-box">💼</div>
+                <div>
+                  <span class="contact-label">LinkedIn Profile</span>
+                  <span class="contact-value">linkedin.com/in/shakeela-syed</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/Shakeelasyed110" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-icon-box">💻</div>
+                <div>
+                  <span class="contact-label">GitHub Repository</span>
+                  <span class="contact-value">github.com/Shakeelasyed110</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form glass-card reveal" id="contact-form" novalidate>
+            <h3 class="form-title">Send Me a Direct Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Sarah Khan" required>
+              <span class="error-msg" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="sarah@example.com" required>
+              <span class="error-msg" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Project Collaboration" required>
+              <span class="error-msg" id="subject-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Hello Shakeela, I reviewed your profile and would love to discuss..." required></textarea>
+              <span class="error-msg" id="message-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-shine btn-block" id="submit-btn">
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo">
+          <span class="brand-bracket">&lt;</span>Shakeela Syed<span class="brand-bracket">/&gt;</span>
+        </a>
+        <p>Final Year BS Software Engineering Student &bull; SQA &bull; UI/UX &bull; Frontend</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Shakeela Syed. Crafted with quality & passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
